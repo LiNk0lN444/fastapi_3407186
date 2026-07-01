@@ -2,7 +2,7 @@
 
 ## Datos del Aprendiz
 
-**Nombre:** Adrian Felipe Palacios Martinez
+**Nombre:** Lincoln Eduardo Castro Esquivel>
 **Ficha:** 3407186
 **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)
 **SENA**
